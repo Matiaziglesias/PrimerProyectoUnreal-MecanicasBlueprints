@@ -1,0 +1,8 @@
+# Unreal Engine
+Intermediate/
+Saved/
+DerivedDataCache/
+Binaries/
+Build/
+Plugins/*/Intermediate/
+Plugins/*/Binaries/
